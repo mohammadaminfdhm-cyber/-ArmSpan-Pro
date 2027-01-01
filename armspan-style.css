@@ -1,0 +1,273 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --background: #080d19;
+    --surface: #111a2b;
+    --surface-light: #18243a;
+    --primary: #39a9ff;
+    --secondary: #765cff;
+    --text: #f3f7ff;
+    --muted: #9aaac0;
+    --border: rgba(255,255,255,0.09);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Vazirmatn', sans-serif;
+    background:
+        radial-gradient(circle at 15% 10%, #172c50 0, transparent 35%),
+        radial-gradient(circle at 90% 70%, #211b46 0, transparent 30%),
+        var(--background);
+    color: var(--text);
+    min-height: 100vh;
+    line-height: 1.8;
+}
+
+.main-header {
+    height: 85px;
+    padding: 0 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border);
+    background: rgba(8,13,25,0.85);
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+    direction: ltr;
+}
+
+.logo strong {
+    color: var(--primary);
+}
+
+.header-label {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.container {
+    width: min(1050px, 90%);
+    margin: 65px auto;
+}
+
+.hero {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.tag {
+    display: inline-block;
+    direction: ltr;
+    color: var(--primary);
+    background: rgba(57,169,255,0.12);
+    padding: 5px 16px;
+    border-radius: 30px;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.hero h1 {
+    font-size: clamp(25px, 4vw, 39px);
+    margin: 20px 0 12px;
+    font-weight: 800;
+}
+
+.hero p {
+    color: var(--muted);
+    max-width: 650px;
+    margin: auto;
+    font-size: 14px;
+}
+
+.measurement-card {
+    background: linear-gradient(145deg, #142039, #101828);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 30px;
+    margin-bottom: 25px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+.measurement-card h2 {
+    font-size: 19px;
+    margin-bottom: 22px;
+}
+
+.measurement-card > p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.upload-area {
+    border: 2px dashed rgba(57,169,255,0.35);
+    border-radius: 17px;
+    padding: 45px 20px;
+    text-align: center;
+    background: rgba(57,169,255,0.035);
+    transition: 0.3s;
+}
+
+.upload-area:hover {
+    border-color: var(--primary);
+    background: rgba(57,169,255,0.08);
+}
+
+.upload-icon {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.upload-area h3 {
+    font-size: 17px;
+}
+
+.upload-area p {
+    color: var(--muted);
+    font-size: 12px;
+    margin: 8px 0 20px;
+}
+
+.upload-button,
+.remove-button {
+    display: inline-block;
+    border: none;
+    border-radius: 10px;
+    padding: 11px 25px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.upload-button {
+    background: linear-gradient(100deg, #168eea, #6657ed);
+    color: white;
+}
+
+.upload-button:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.15);
+}
+
+.preview-container {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.preview-container img {
+    display: block;
+    width: 100%;
+    max-height: 550px;
+    object-fit: contain;
+    border-radius: 12px;
+    background: #080d19;
+    border: 1px solid var(--border);
+}
+
+.remove-button {
+    margin-top: 15px;
+    background: #34202a;
+    color: #ff9da9;
+}
+
+.status-message,
+.calibration-status {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 18px;
+}
+
+.calibration-status {
+    background: rgba(57,169,255,0.08);
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid rgba(57,169,255,0.15);
+}
+
+.result-box {
+    background: rgba(57,169,255,0.06);
+    border: 1px solid rgba(57,169,255,0.15);
+    border-radius: 15px;
+    padding: 30px;
+    text-align: center;
+}
+
+.result-box > span {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.result-number {
+    margin: 15px 0;
+    direction: ltr;
+}
+
+.result-number span {
+    font-size: 55px;
+    font-weight: 800;
+    color: var(--primary);
+}
+
+.result-number small {
+    font-size: 14px;
+    color: var(--muted);
+    margin-left: 8px;
+}
+
+.result-box p {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 12px;
+}
+
+footer p {
+    margin-top: 5px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 600px) {
+    .main-header {
+        padding: 0 5%;
+        height: 70px;
+    }
+
+    .header-label {
+        font-size: 10px;
+    }
+
+    .container {
+        margin: 40px auto;
+    }
+
+    .measurement-card {
+        padding: 20px;
+    }
+
+    .upload-area {
+        padding: 35px 12px;
+    }
+
+    .result-number span {
+        font-size: 42px;
+    }
+}

@@ -1,0 +1,124 @@
+```html
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ArmSpan Pro | اندازه‌گیری طول دو دست باز</title>
+
+    <link rel="stylesheet" href="armspan-style.css">
+
+    <script src="armspan-engine.js" defer></script>
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <span>ArmSpan</span>
+            <strong>Pro</strong>
+        </div>
+
+        <span class="header-label">سیستم هوشمند اندازه‌گیری بدن</span>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <span class="tag">AI BODY MEASUREMENT</span>
+
+            <h1>اندازه‌گیری هوشمند طول دو دست باز</h1>
+
+            <p>
+                تصویر خود را بارگذاری کنید و فاصله دقیق نوک انگشت
+                وسط دست چپ تا نوک انگشت وسط دست راست را اندازه‌گیری کنید.
+            </p>
+        </section>
+
+        <section class="measurement-card">
+
+            <h2>مرحله اول: بارگذاری تصویر</h2>
+
+            <div class="upload-area" id="uploadArea">
+
+                <div class="upload-icon">📷</div>
+
+                <h3>تصویر خود را انتخاب کنید</h3>
+
+                <p>فرمت‌های JPG، PNG و WEBP</p>
+
+                <label for="imageInput" class="upload-button">
+                    انتخاب تصویر
+                </label>
+
+                <input
+                    type="file"
+                    id="imageInput"
+                    accept="image/jpeg,image/png,image/webp"
+                    hidden
+                >
+
+            </div>
+
+            <div class="preview-container" id="previewContainer" hidden>
+
+                <img id="previewImage" alt="تصویر انتخاب شده">
+
+                <button id="removeImage" class="remove-button">
+                    حذف تصویر
+                </button>
+
+            </div>
+
+            <div class="status-message" id="statusMessage">
+                هنوز تصویری انتخاب نشده است.
+            </div>
+
+        </section>
+
+        <section class="measurement-card">
+
+            <h2>مرحله دوم: کالیبراسیون</h2>
+
+            <p>
+                در نسخه بعدی، چهار گوشه مرجع واقعی را روی تصویر
+                مشخص می‌کنیم تا مقیاس اندازه‌گیری تعیین شود.
+            </p>
+
+            <div class="calibration-status" id="calibrationStatus">
+                در انتظار تصویر
+            </div>
+
+        </section>
+
+        <section class="measurement-card">
+
+            <h2>مرحله سوم: نتیجه اندازه‌گیری</h2>
+
+            <div class="result-box">
+
+                <span>طول دو دست باز</span>
+
+                <div class="result-number">
+                    <span id="armSpanResult">---</span>
+                    <small>سانتی‌متر</small>
+                </div>
+
+                <p id="resultStatus">
+                    ابتدا تصویر خود را بارگذاری کنید.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        ArmSpan Pro © 2026
+        <p>Independent Body Measurement Project</p>
+    </footer>
+
+</body>
+</html>
+```
